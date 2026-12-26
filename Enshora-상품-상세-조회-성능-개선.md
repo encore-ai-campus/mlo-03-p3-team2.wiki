@@ -65,6 +65,8 @@ P95 응답 시간은 **620ms에서 45ms로 575ms(약 93%) 줄었다.**
 두 실험은 각각 로컬 테스트 API에서 상품 ID와 조회 결과의 행 수를 반환하는 경로를
 측정했다. 응답 시간에는 API 처리, DB 연결 대기, 네트워크 전송, DB 조회가 포함된다.
 
+[상품 상세 팬아웃 API 부하테스트 보고서](https://github.com/encore-ai-campus/mlo-03-p3-team2/blob/main/docs/load-tests/enshora-product-detail-fanout-benchmark.md)
+
 ## 5. 적용 과정
 
 1. **상품 상세 문서 준비** — 테스트용 MongoDB에 상품 30,000건을 상품당 한 문서로
